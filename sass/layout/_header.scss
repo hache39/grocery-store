@@ -1,0 +1,235 @@
+@use "../abstracts/variables" as *;
+
+main {
+  position: relative;
+}
+
+header {
+  display: flex;
+  align-items: baseline;
+}
+
+.logo {
+  padding-top: 33px;
+  img {
+    width: 180px;
+    height: 30px;
+  }
+}
+
+nav {
+  padding-top: 30px;
+
+  ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    li {
+      list-style: none;
+      a {
+        text-decoration: none;
+        font-size: 15px;
+        &:hover {
+          opacity: 0.5;
+        }
+      }
+    }
+  }
+  &.menu {
+    width: 646px;
+    margin-left: 250px;
+    justify-content: space-between;
+    li {
+      &:nth-child(1) {
+        border-bottom: 2px solid #f38160;
+        a {
+          color: #f38160;
+        }
+      }
+      a {
+        color: #403c39;
+      }
+    }
+  }
+  &.ingreso {
+    margin-left: 140px;
+
+    li {
+      &:nth-child(1) {
+        a {
+          img {
+            width: 21px;
+            height: 26px;
+          }
+        }
+      }
+      &:nth-child(2) {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-left: 15px;
+        width: 100px;
+        height: 50px;
+        a {
+          color: #f38160;
+        }
+      }
+      &:nth-child(3) {
+        display: flex;
+        width: 140px;
+        height: 50px;
+        background-color: #f38160;
+        border-radius: 15px;
+        align-items: center;
+        justify-content: center;
+        a {
+          color: white;
+        }
+      }
+    }
+  }
+}
+
+.hero {
+  margin-top: 70px;
+  margin-bottom: 48px;
+  width: 762px;
+  height: 292px;
+
+  h1 {
+    font-family: $monserrat-font;
+    font-size: 80px;
+
+    span {
+      color: #f38160;
+    }
+  }
+
+  p {
+    margin-top: 16px;
+
+    width: 648px;
+    font-size: 24px;
+    color: #949494;
+  }
+}
+
+form {
+  display: flex;
+  input {
+    width: 450px;
+    height: 60px;
+    border: #949494;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    background-color: #d0d0d240;
+    color: #949494;
+    padding-left: 32px;
+    font-size: 18px;
+  }
+  button {
+    width: 60px;
+    height: 60px;
+    margin: 0px;
+    background-color: #f38160;
+    border: none;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    color: white;
+  }
+}
+
+div.beneficios {
+  margin-top: 40px;
+  ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 20px;
+    width: 400px;
+    height: 70px;
+    padding: 0px;
+    list-style: none;
+
+    li {
+      font-size: 18px;
+      color: #949494;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+
+      &::before {
+        content: "✓";
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 20px;
+        height: 20px;
+        background-color: #f0b70d;
+        color: white;
+        border-radius: 50%;
+      }
+    }
+  }
+}
+
+div.hero-imagen-container {
+  position: absolute;
+  width: 1066px;
+  height: 712px;
+  right: 5px;
+  top: -135px;
+  z-index: -1;
+
+  .rectangulo1 {
+    position: absolute;
+    top: 173px;
+    right: 356px;
+    transform: rotate(106deg);
+    z-index: -2;
+    div {
+      width: 326px;
+      height: 357px;
+      border: 1px solid #f0b70d;
+      border-radius: 15px;
+    }
+  }
+
+  .rectangulo2 {
+    position: absolute;
+
+    transform: rotate(49deg);
+    top: 335px;
+    right: 261px;
+    z-index: -2;
+    div {
+      width: 324px;
+      height: 357px;
+      border: 1px solid #f38160;
+      border-radius: 15px;
+    }
+  }
+}
+
+.Categorias {
+  display: flex;
+  gap: 20px;
+  margin-top: 66px;
+  padding: 30px;
+
+  div {
+    width: 300px;
+    height: 218px;
+
+    h3 {
+      font-size: 20px;
+      margin-top: 15px;
+      margin-bottom: 8px;
+      font-weight: 400;
+    }
+
+    p {
+      color: #909090;
+    }
+  }
+}

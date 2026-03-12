@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grocery Store</title>
+  </head>
+
+  <body>
+    <input type="checkbox" id="nav-check" class="nav-check" />
+    <header>
+      <figure class="logo">
+        <img src="/imagenes/FinestMart.png" alt="" />
+      </figure>
+      <nav class="menu">
+        <ul class="nav-list">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Categorias</a></li>
+          <li><a href="#">Sales</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+      <nav class="ingreso">
+        <ul class="nav-ingreso">
+          <li>
+            <a href="#"><img src="/imagenes/Vectorbolsa.png" alt="" /></a>
+          </li>
+          <li><a href="#">Sign In</a></li>
+          <li><a href="#">Sign Up</a></li>
+        </ul>
+      </nav>
+      <label for="nav-check" class="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+    </header>
+
+    <div class="mobile-nav">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Categorias</a></li>
+        <li><a href="#">Sales</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+      <div class="mobile-nav__btns">
+        <a href="#">Sign In</a>
+        <a href="#" class="mobile-nav__signup">Sign Up</a>
+      </div>
+    </div>
+    <main>
+      <div class="hero">
+        <h1>Let your <span>groceries</span> come to you</h1>
+        <p>
+          Get fresh groceries online without stepping out to make delicious food
+          with the freshest ingredients
+        </p>
+      </div>
+      <form class="search-form">
+        <input type="text" placeholder="Search here" />
+        <button type="submit">
+          <img src="/imagenes/Search.svg" alt="" />
+        </button>
+      </form>
+
+      <div class="beneficios">
+        <ul>
+          <li>Fresh Vegetables</li>
+          <li>100% Guarantee</li>
+          <li>Cash on Delivery</li>
+          <li>Fast Delivery</li>
+        </ul>
+      </div>
+      <div class="hero-imagen-container">
+        <figure class="hero-imagen">
+          <img
+            src="/imagenes/delivery-concept-handsome-african-american-deliver-AZUZTZ3 1.png"
+            alt=""
+          />
+        </figure>
+        <figure class="rectangulo1">
+          <div></div>
+        </figure>
+        <figure class="rectangulo2">
+          <div></div>
+        </figure>
+      </div>
+
+      <section class="Categorias">
+        <div>
+          <img src="/imagenes/Dairy1.png" alt="" />
+          <h3>Dairy Products</h3>
+          <p>Fresh milk, cheese, yogurt, and other dairy essentials.</p>
+        </div>
+        <div>
+          <img src="/imagenes/Fruits and vegetables2.png" alt="" />
+          <h3>Vegetables & Fruits</h3>
+          <p>A wide selection of fresh fruits and vegetables sourced.</p>
+        </div>
+        <div>
+          <img src="/imagenes/Condiments3.png" alt="" />
+          <h3>Spices & Seasonings</h3>
+          <p>Enhance your dishes with high-quality spices.</p>
+        </div>
+        <div>
+          <img src="/imagenes/Baby food4.png" alt="" />
+          <h3>Honey</h3>
+          <p>Pure and natural honey perfect for sweetening drinks.</p>
+        </div>
+        <div>
+          <img src="/imagenes/Grain and pasta5.png" alt="" />
+          <h3>Flour</h3>
+          <p>High-quality flour for all your baking needs.</p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2023 Grocery Store. All rights reserved.</p>
+      <div id="app"></div>
+      <script type="module" src="/src/main.js"></script>
+    </footer>
+  </body>
+</html>

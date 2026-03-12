@@ -1,0 +1,11 @@
+@use "../abstracts/variables" as v;
+
+html * {
+  font-family: v.$poppins-font;
+}
+
+body {
+  overflow-x: hidden;
+  margin-left: 150px;
+  margin-right: 110px;
+}
